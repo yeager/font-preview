@@ -1,0 +1,12 @@
+{
+  "name": "font-preview",
+  "version": "0.2.10",
+  "module": "font_preview",
+  "python_path": "src",
+  "entry": "font_preview.main:main",
+  "icon": "font-preview",
+  "description": "A better font viewer for Linux \u2014 preview, compare, and analyze Unicode coverage",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-fonttools, python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-fonttools, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}

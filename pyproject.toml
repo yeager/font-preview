@@ -32,3 +32,7 @@ Homepage = "https://github.com/yeager/font-preview"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/font-preview.svg", "data/icons/se.danielnylander.FontPreview.svg"]
+"share/applications" = ["data/se.danielnylander.FontPreview.desktop"]
